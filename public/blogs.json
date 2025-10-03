@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "coverPhoto": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "title": "Getting Started with React",
+    "authorImg": "https://images.unsplash.com/photo-1603415526960-f7e0328a5e4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80",
+    "authorName": "John Doe",
+    "postedDate": "2025-09-20",
+    "readingTime": 5,
+    "hashtags": ["#React", "#JavaScript", "#WebDev"]
+  },
+  {
+    "id": 2,
+    "coverPhoto": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "title": "Understanding Tailwind CSS",
+    "authorImg": "https://randomuser.me/api/portraits/women/44.jpg",
+    "authorName": "Jane Smith",
+    "postedDate": "2025-09-22",
+    "readingTime": 7,
+    "hashtags": ["#TailwindCSS", "#CSS", "#Frontend"]
+  },
+  {
+    "id": 3,
+    "coverPhoto": "https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "title": "Mastering Node.js Basics",
+    "authorImg": "https://randomuser.me/api/portraits/men/76.jpg",
+    "authorName": "Alex Brown",
+    "postedDate": "2025-09-25",
+    "readingTime": 6,
+    "hashtags": ["#NodeJS", "#Backend", "#JavaScript"]
+  },
+  {
+    "id": 4,
+    "coverPhoto": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "title": "Exploring Next.js for Modern Web Apps",
+    "authorImg": "https://randomuser.me/api/portraits/women/68.jpg",
+    "authorName": "Emily Davis",
+    "postedDate": "2025-09-28",
+    "readingTime": 8,
+    "hashtags": ["#NextJS", "#SSR", "#React"]
+  }
+]
